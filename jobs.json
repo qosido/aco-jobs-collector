@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T09:29:08.949Z",
+  "updatedAt": "2026-12-30T17:47:28.301Z",
   "diagnostics": {
     "ice": {
-      "pagesCollected": 0,
-      "rawCount": 0,
-      "uniqueCount": 0,
+      "pagesCollected": 10,
+      "rawCount": 100,
+      "uniqueCount": 100,
       "duplicatedPageDetected": false,
-      "firstPageHtmlLength": 77,
-      "firstPageTrCount": 0,
-      "firstPageTdCount": 0,
-      "firstPageHasArtInstructor": false,
-      "firstPageHasRecruiting": false,
-      "firstPagePreview": ""
+      "firstPageHtmlLength": 184629,
+      "firstPageTrCount": 20,
+      "firstPageTdCount": 92,
+      "firstPageHasArtInstructor": true,
+      "firstPageHasRecruiting": true,
+      "firstPagePreview": "공고 < 채용공고 < 채용 < 채용/시험 | 인천광역시교육청 본문으로 바로가기 메인메뉴 바로가기 이 누리집은 대한민국 공식 전자정부 누리집입니다. --> 로그인 메뉴스크랩 국가상징 KOR Language English Japanese Chinese Vietnamese Russian Mongolian Thai Uzbek --> 블로그 바로가기 유튜브 바로가기 페이스북 바로가기 인스타그램 바로가기 카카오톡 바로가기 SNS SNS 블로그 바로가기 트위터 바로가기 페이스북 바로가기 카카오톡 바로가기 인스타그램 바로가기 유튜브 바로가기 --> --> --> Tel.070.4021.7078 접수 받고 있습니다. --> --> --> --> --> --> 오늘하루열지않기 --> --> --> 닫기 --> --> --> --> 소식 교육 행정 채용/시험 참여/신청 개인정보처리방침 인천광역시교육청 관련사이트 -2 ℃ 미세먼지 보통 교육청소식 교육청소식 학생성공시대 를 여는 인천교육 INCHEON M"
     },
     "sen": {
       "keywords": [
@@ -87,26 +87,26 @@
       ],
       "region": "인천 전체",
       "searchField": "wr_subject||wr_content",
-      "searchRequests": 7,
-      "rawParsedCount": 194,
+      "searchRequests": 6,
+      "rawParsedCount": 187,
       "domFallbackCount": 0,
-      "uniqueCount": 113,
+      "uniqueCount": 112,
       "activeCount": 4,
-      "detailPagesChecked": 113,
-      "detailDatesFixed": 99,
-      "oldPostsClosed": 109,
+      "detailPagesChecked": 112,
+      "detailDatesFixed": 98,
+      "oldPostsClosed": 108,
       "detailErrors": 0,
       "keywordCounts": {
         "플루트": 27,
-        "플룻": 167
+        "플룻": 160
       },
       "pageCounts": {
         "플루트": 2,
-        "플룻": 5
+        "플룻": 4
       },
       "firstPageHtmlLengths": {
-        "플루트": 220534,
-        "플룻": 539767
+        "플루트": 203749,
+        "플룻": 524555
       }
     },
     "goe": {
@@ -157,20 +157,20 @@
         "합주"
       ],
       "searches": 8,
-      "rawParsedCount": 48,
+      "rawParsedCount": 40,
       "relevantCount": 6,
       "uniqueCount": 6,
       "combinationCounts": {
         "기간제/사립교원 | 부천시": {
-          "raw": 11,
+          "raw": 9,
           "relevant": 1
         },
         "기간제/사립교원 | 김포시": {
-          "raw": 5,
+          "raw": 4,
           "relevant": 1
         },
         "기간제/사립교원 | 시흥시": {
-          "raw": 8,
+          "raw": 4,
           "relevant": 0
         },
         "기간제/사립교원 | 광명시": {
@@ -186,7 +186,7 @@
           "relevant": 1
         },
         "초중등시간강사(자유학기활동강사 특기적성(방과후) 포함) | 시흥시": {
-          "raw": 11,
+          "raw": 10,
           "relevant": 2
         },
         "초중등시간강사(자유학기활동강사 특기적성(방과후) 포함) | 광명시": {
@@ -197,24 +197,24 @@
     }
   },
   "sourceCounts": {
-    "ice": 0,
+    "ice": 100,
     "sen": 28,
     "artmore": 52,
     "artinfo": 14,
-    "lessoninfo": 113,
+    "lessoninfo": 112,
     "goe": 6
   },
   "locationCoverage": {
     "ice": {
-      "total": 0,
-      "active": 0,
+      "total": 100,
+      "active": 13,
       "withAddress": 0,
       "addressRate": 0,
-      "withOrganization": 0,
-      "organizationRate": 0,
-      "withRegion": 0,
+      "withOrganization": 100,
+      "organizationRate": 100,
+      "withRegion": 100,
       "activeWithAddress": 0,
-      "activeWithOrganization": 0
+      "activeWithOrganization": 13
     },
     "sen": {
       "total": 28,
@@ -250,13 +250,13 @@
       "activeWithOrganization": 1
     },
     "lessoninfo": {
-      "total": 113,
+      "total": 112,
       "active": 4,
       "withAddress": 0,
       "addressRate": 0,
       "withOrganization": 0,
       "organizationRate": 0,
-      "withRegion": 113,
+      "withRegion": 112,
       "activeWithAddress": 0,
       "activeWithOrganization": 0
     },
@@ -272,15 +272,15 @@
       "activeWithOrganization": 6
     },
     "total": {
-      "total": 213,
+      "total": 312,
       "withAddress": 60,
-      "addressRate": 28.2,
-      "withOrganization": 87,
-      "organizationRate": 40.8
+      "addressRate": 19.2,
+      "withOrganization": 187,
+      "organizationRate": 59.9
     }
   },
-  "count": 213,
-  "activeCount": 67,
+  "count": 312,
+  "activeCount": 80,
   "jobs": [
     {
       "id": "sen_117423",
@@ -335,6 +335,29 @@
       "autoCollected": true
     },
     {
+      "id": "job_1g5qftv",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-30",
+      "recruitStatus": "대기중",
+      "isActive": true,
+      "organization": "세계로국제중고등학교",
+      "jobType": "예체능강사",
+      "title": "2027학년도 문화·예술 선택교과 강사 채용",
+      "deadline": "2027-01-08",
+      "startDate": "2027-03-03",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "세계로국제중고등학교 예체능강사 2027학년도 문화·예술 선택교과 강사 채용",
+      "autoCollected": true
+    },
+    {
       "id": "sen_117458",
       "source": "서울교육일자리포털",
       "sourceId": "sen",
@@ -383,7 +406,7 @@
       "matchedKeywords": [
         "오케스트라"
       ],
-      "searchText": "서울신상계초등학교 (신상계초)오케스트라 파트지도 개인위탁 외부강사 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 3건 서울신상계초등학교 | 02-935-7095 | 등록일 : 2026-12-30 조회수 : 35 (신상계초)오케스트라 파트지도 개인위탁 외부강사 채용 공고 --> 과목(담당업무) 클라리넷, 오보에/바순, 호른. 토롬본/유포늄/튜바",
+      "searchText": "서울신상계초등학교 (신상계초)오케스트라 파트지도 개인위탁 외부강사 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 3건 서울신상계초등학교 | 02-935-7095 | 등록일 : 2026-12-30 조회수 : 104 (신상계초)오케스트라 파트지도 개인위탁 외부강사 채용 공고 --> 과목(담당업무) 클라리넷, 오보에/바순, 호른. 토롬본/유포늄/튜바",
       "autoCollected": true
     },
     {
@@ -493,7 +516,7 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "장기고등학교 [장기고등학교] 2027학년도 기간제 교원 채용 공고(미술, 역사, 음악) 미술, 역사, 음악 장기고등학교 031-984-1851 등록일 : 2026/12/30 조회수 : 147 마감임박 [장기고등학교] 2027학년도 기간제 교원 채용 공고(미술, 역사, 음악) 모집정보 시급 신입 | 김포시 채용인원 3 접수기간 2026/12/30 ~ 2027/01/05 채용기간 2027/03/01 ~ 2028/02/29 직무분야 미술, 역사, 음악 상세보기",
+      "searchText": "장기고등학교 [장기고등학교] 2027학년도 기간제 교원 채용 공고(미술, 역사, 음악) 미술, 역사, 음악 장기고등학교 031-984-1851 등록일 : 2026/12/30 조회수 : 271 마감임박 [장기고등학교] 2027학년도 기간제 교원 채용 공고(미술, 역사, 음악) 모집정보 시급 신입 | 김포시 채용인원 3 접수기간 2026/12/30 ~ 2027/01/05 채용기간 2027/03/01 ~ 2028/02/29 직무분야 미술, 역사, 음악 상세보기",
       "autoCollected": true
     },
     {
@@ -520,7 +543,7 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "우신고등학교 2027학년도 우신고등학교 기간제교원 채용 (영어, 국어, 체육, 음악, 전문상담, 특수, 교양(에세이)) 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 23건 우신고등학교 | 02-2610-1506 | 등록일 : 2026-12-30 조회수 : 221 2027학년도 우신고등학교 기간제교원 채용 (영어, 국어, 체육, 음악, 전문상담, 특수, 교양(에세이)) --> 과목(담당업무) 영어, 국어, 체육, 유도, 음악, 전문상담, 특수, 교양(에세이)",
+      "searchText": "우신고등학교 2027학년도 우신고등학교 기간제교원 채용 (영어, 국어, 체육, 음악, 전문상담, 특수, 교양(에세이)) 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 23건 우신고등학교 | 02-2610-1506 | 등록일 : 2026-12-30 조회수 : 560 2027학년도 우신고등학교 기간제교원 채용 (영어, 국어, 체육, 음악, 전문상담, 특수, 교양(에세이)) --> 과목(담당업무) 영어, 국어, 체육, 유도, 음악, 전문상담, 특수, 교양(에세이)",
       "autoCollected": true
     },
     {
@@ -600,7 +623,7 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "범박중학교 부천범박중 기간제교원 채용 공고(음악/중국어) 음악 / 중국어 범박중학교 032-610-2713 등록일 : 2026/12/29 조회수 : 668 부천범박중 기간제교원 채용 공고(음악/중국어) 모집정보 시급 경력무관 | 부천시 채용인원 2 접수기간 2027/03/01 ~ 2027/08/16 채용기간 2027/03/01 ~ 2027/08/16 직무분야 음악 / 중국어 상세보기",
+      "searchText": "범박중학교 부천범박중 기간제교원 채용 공고(음악/중국어) 음악 / 중국어 범박중학교 032-610-2713 등록일 : 2026/12/29 조회수 : 732 부천범박중 기간제교원 채용 공고(음악/중국어) 모집정보 시급 경력무관 | 부천시 채용인원 2 접수기간 2027/03/01 ~ 2027/08/16 채용기간 2027/03/01 ~ 2027/08/16 직무분야 음악 / 중국어 상세보기",
       "autoCollected": true
     },
     {
@@ -707,7 +730,7 @@
       "matchedKeywords": [
         "악기"
       ],
-      "searchText": "서울치현초등학교 2027학년도 치현초 초등예술하나 1인 1악기 협력강사 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 1건 서울치현초등학교 | 02-2661-6272 | 등록일 : 2026-12-29 조회수 : 759 2027학년도 치현초 초등예술하나 1인 1악기 협력강사 채용 공고 --> 과목(담당업무) 1인 1악기 협력강사, 리듬컵타, 오카리나, 바이올린, 우쿨렐레, 통기타",
+      "searchText": "서울치현초등학교 2027학년도 치현초 초등예술하나 1인 1악기 협력강사 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 1건 서울치현초등학교 | 02-2661-6272 | 등록일 : 2026-12-29 조회수 : 821 2027학년도 치현초 초등예술하나 1인 1악기 협력강사 채용 공고 --> 과목(담당업무) 1인 1악기 협력강사, 리듬컵타, 오카리나, 바이올린, 우쿨렐레, 통기타",
       "autoCollected": true
     },
     {
@@ -735,7 +758,7 @@
         "음악",
         "악기"
       ],
-      "searchText": "시화나래유치원 2027학년도 시화나래유치원 방과후 과정 특성화 프로그램 강사 채용 공고 유아음악 악기(1학기 오르프+장구, 2학기 실로폰) 시화나래유치원 031-364-3640 등록일 : 2026/12/29 조회수 : 346 마감임박 2027학년도 시화나래유치원 방과후 과정 특성화 프로그램 강사 채용 공고 모집정보 시급 경력무관 | 시흥시 채용인원 1 접수기간 2026/12/29 ~ 2027/01/04 채용기간 2027/03/15 ~ 2028/02/29 직무분야 유아음악 악기(1학기 오르프+장구, 2학기 실로폰) 상세보기",
+      "searchText": "시화나래유치원 2027학년도 시화나래유치원 방과후 과정 특성화 프로그램 강사 채용 공고 유아음악 악기(1학기 오르프+장구, 2학기 실로폰) 시화나래유치원 031-364-3640 등록일 : 2026/12/29 조회수 : 367 마감임박 2027학년도 시화나래유치원 방과후 과정 특성화 프로그램 강사 채용 공고 모집정보 시급 경력무관 | 시흥시 채용인원 1 접수기간 2026/12/29 ~ 2027/01/04 채용기간 2027/03/15 ~ 2028/02/29 직무분야 유아음악 악기(1학기 오르프+장구, 2학기 실로폰) 상세보기",
       "autoCollected": true
     },
     {
@@ -847,6 +870,52 @@
       "autoCollected": true
     },
     {
+      "id": "job_3x96m4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-28",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천미송초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 방과후 과정 특성화 개인위탁강사 모집",
+      "deadline": "2027-01-04",
+      "startDate": "2027-04-01",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천미송초등학교병설유치원 (공립) 예체능강사 2027학년도 유치원 방과후 과정 특성화 개인위탁강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_pyh4lj",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-28",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "영화초등학교 (사립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 영화초등학교 재능교육 프로그램 운영 강사 모집",
+      "deadline": "2027-01-04",
+      "startDate": "2027-03-11",
+      "endDate": "2028-02-11",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "영화초등학교 (사립) 예체능강사 2027학년도 영화초등학교 재능교육 프로그램 운영 강사 모집",
+      "autoCollected": true
+    },
+    {
       "id": "sen_117160",
       "source": "서울교육일자리포털",
       "sourceId": "sen",
@@ -869,7 +938,7 @@
       "matchedKeywords": [
         "관악"
       ],
-      "searchText": "서울특별시동작관악교육지원청 2027 동작관악교육지원청 응급 위기대응관(기간제) 공개 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 1건 서울특별시동작관악교육지원청 | 02-810-8374 | 등록일 : 2026-12-28 조회수 : 480 2027 동작관악교육지원청 응급 위기대응관(기간제) 공개 채용 공고 --> 과목(담당업무) 응급위기대응관_위기대응 및 학교현장 지원",
+      "searchText": "서울특별시동작관악교육지원청 2027 동작관악교육지원청 응급 위기대응관(기간제) 공개 채용 공고 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 1건 서울특별시동작관악교육지원청 | 02-810-8374 | 등록일 : 2026-12-28 조회수 : 506 2027 동작관악교육지원청 응급 위기대응관(기간제) 공개 채용 공고 --> 과목(담당업무) 응급위기대응관_위기대응 및 학교현장 지원",
       "autoCollected": true
     },
     {
@@ -895,7 +964,7 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "보성중학교 2027학년도 보성고등학교 기간제교사 채용 공고 (수학,화학,국어,음악) 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 23건 보성중학교 | 02-2152-2552 | 등록일 : 2026-12-28 조회수 : 1543 2027학년도 보성고등학교 기간제교사 채용 공고 (수학,화학,국어,음악) --> 과목(담당업무) 수학, 화학, 국어, 음악",
+      "searchText": "보성중학교 2027학년도 보성고등학교 기간제교사 채용 공고 (수학,화학,국어,음악) 초기화 검색 채용정보 지역별 등록순 마감순 5개씩 보기 10개씩 보기 15개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 200개씩 보기 300개씩 보기 마감제외 오늘의채용공고 검색 검색건수 23건 보성중학교 | 02-2152-2552 | 등록일 : 2026-12-28 조회수 : 1607 2027학년도 보성고등학교 기간제교사 채용 공고 (수학,화학,국어,음악) --> 과목(담당업무) 수학, 화학, 국어, 음악",
       "autoCollected": true
     },
     {
@@ -950,7 +1019,30 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "경기항공고등학교 경기항공고 기간제교원 채용 공고(국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어)) 국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어) 경기항공고등학교 070-4360-6655 등록일 : 2026/12/28 조회수 : 3115 마감임박 경기항공고 기간제교원 채용 공고(국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어)) 모집정보 시급 경력무관 | 광명시 채용인원 23 접수기간 2026/12/28 ~ 2027/01/04 채용기간 2027/03/01 ~ 2028/02/29 직무분야 국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어) 상세보기",
+      "searchText": "경기항공고등학교 경기항공고 기간제교원 채용 공고(국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어)) 국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어) 경기항공고등학교 070-4360-6655 등록일 : 2026/12/28 조회수 : 3288 마감임박 경기항공고 기간제교원 채용 공고(국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어)) 모집정보 시급 경력무관 | 광명시 채용인원 23 접수기간 2026/12/28 ~ 2027/01/04 채용기간 2027/03/01 ~ 2028/02/29 직무분야 국어, 수학, 통합사회, 역사, 물리, 화학, 체육, 음악, 영어, 건설, 전기전자통신, 기계, 연극영화, 정보컴퓨터, 보건, 사서, 취업전문교사(국어) 상세보기",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1bn2ui9",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-28",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천심곡초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천심곡초등학교 문화예술(악기 지도) 강사 선발 공고",
+      "deadline": "2026-12-31",
+      "startDate": "2027-03-08",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천심곡초등학교 (공립) 예체능강사 2027학년도 인천심곡초등학교 문화예술(악기 지도) 강사 선발 공고",
       "autoCollected": true
     },
     {
@@ -980,6 +1072,29 @@
       "autoCollected": true
     },
     {
+      "id": "job_vhgpdr",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-24",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천만수초등학교 (공립)",
+      "jobType": "예체능강사, 돌봄",
+      "title": "2027학년도 만수초등학교 오후돌봄교실 특기적성 강사 채용 공고",
+      "deadline": "2027-01-05",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천만수초등학교 (공립) 예체능강사, 돌봄 2027학년도 만수초등학교 오후돌봄교실 특기적성 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
       "id": "sen_117111",
       "source": "서울교육일자리포털",
       "sourceId": "sen",
@@ -1006,6 +1121,52 @@
       "autoCollected": true
     },
     {
+      "id": "job_f23uo4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-24",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천석남서초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 놀이 체육 지도강사 모집 공고",
+      "deadline": "2026-12-31",
+      "startDate": "2027-03-22",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천석남서초등학교 (공립) 예체능강사 2027학년도 놀이 체육 지도강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1q8ds5z",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-24",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천석남서초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 1인 1악기 지도 강사 모집 (석남서초)",
+      "deadline": "2026-12-31",
+      "startDate": "2027-03-15",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천석남서초등학교 (공립) 예체능강사 2027학년도 1인 1악기 지도 강사 모집 (석남서초)",
+      "autoCollected": true
+    },
+    {
       "id": "sen_117053",
       "source": "서울교육일자리포털",
       "sourceId": "sen",
@@ -1029,6 +1190,52 @@
         "오케스트라"
       ],
       "searchText": "서울용강초등학교 2027학년도 국악오케스트라 지도 강사 모집 공고(가야금, 피리, 대금/소금, 타악) -",
+      "autoCollected": true
+    },
+    {
+      "id": "job_vdxago",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-24",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천중앙초등학교 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "교육균형발전 학교 맞춤형 지원 사업 연극 강사 모집 공고",
+      "deadline": "2026-12-30",
+      "startDate": "2027-03-29",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천중앙초등학교 (공립) 예체능강사, 기타 교육균형발전 학교 맞춤형 지원 사업 연극 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_usp7od",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-24",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천동방초등학교 (공립)",
+      "jobType": "예체능강사, 방과후강사",
+      "title": "2027학년도 동방초등학교 초등돌봄교실 특기적성 강사 모집",
+      "deadline": "2026-12-30",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천동방초등학교 (공립) 예체능강사, 방과후강사 2027학년도 동방초등학교 초등돌봄교실 특기적성 강사 모집",
       "autoCollected": true
     },
     {
@@ -1082,14 +1289,106 @@
       "matchedKeywords": [
         "음악"
       ],
-      "searchText": "김포외국어고등학교 2027학년도 김포외국어고등학교 시간강사 (중국어, 체육, 음악, 총 3명) 채용 공고 (1차) 중국어, 체육, 음악 김포외국어고등학교 031-996-7707 등록일 : 2026/12/23 조회수 : 1035 마감임박 2027학년도 김포외국어고등학교 시간강사 (중국어, 체육, 음악, 총 3명) 채용 공고 (1차) 모집정보 시급 경력무관 | 김포시 채용인원 3 접수기간 2026/12/23 ~ 2027/01/04 채용기간 2027/03/01 ~ 2028/02/29 직무분야 중국어, 체육, 음악 상세보기",
+      "searchText": "김포외국어고등학교 2027학년도 김포외국어고등학교 시간강사 (중국어, 체육, 음악, 총 3명) 채용 공고 (1차) 중국어, 체육, 음악 김포외국어고등학교 031-996-7707 등록일 : 2026/12/23 조회수 : 1067 마감임박 2027학년도 김포외국어고등학교 시간강사 (중국어, 체육, 음악, 총 3명) 채용 공고 (1차) 모집정보 시급 경력무관 | 김포시 채용인원 3 접수기간 2026/12/23 ~ 2027/01/04 채용기간 2027/03/01 ~ 2028/02/29 직무분야 중국어, 체육, 음악 상세보기",
       "autoCollected": true
     },
     {
-      "id": "lessoninfo_20170307205423_8969",
+      "id": "job_11q39h4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-23",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "원당중학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "원당중학교 학교운동부지도자(탁구) 채용 재공고",
+      "deadline": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-02-28",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "원당중학교 (공립) 예체능강사 원당중학교 학교운동부지도자(탁구) 채용 재공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1far15f",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-23",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천초은초등학교병설유치원 (공립)",
+      "jobType": "예체능강사, 방과후강사, 기타",
+      "title": "2027학년도 인천초은초등학교병설유치원 방과후 과정 특성화 활동 강사 채용",
+      "deadline": "2026-12-31",
+      "startDate": "2027-03-15",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천초은초등학교병설유치원 (공립) 예체능강사, 방과후강사, 기타 2027학년도 인천초은초등학교병설유치원 방과후 과정 특성화 활동 강사 채용",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1spazf2",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-23",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천아라초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 문화예술 프로그램 악기분야 지도 강사 모집 공고",
+      "deadline": "2026-12-30",
+      "startDate": "2027-03-15",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천아라초등학교 (공립) 예체능강사 2027학년도 문화예술 프로그램 악기분야 지도 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_16pujqk",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-23",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "영종유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 영종유치원 방과후 과정 특성화프로그램 개인위탁 외부강사 공고괗",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-15",
+      "endDate": "2028-01-28",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "영종유치원 (공립) 예체능강사 2027학년도 영종유치원 방과후 과정 특성화프로그램 개인위탁 외부강사 공고괗",
+      "autoCollected": true
+    },
+    {
+      "id": "lessoninfo_261420",
       "source": "레슨인포",
       "sourceId": "lessoninfo",
-      "sourceItemId": "20170307205423_8969",
+      "sourceItemId": "261420",
       "postedAt": "2026-12-23",
       "recruitStatus": "모집중",
       "isActive": true,
@@ -1101,7 +1400,7 @@
       "endDate": "",
       "region": "인천 검단구",
       "address": "",
-      "url": "https://www.lessoninfo.co.kr/board/board.php?board_code=20130529164321_7227&code=20170307205423_8969&bo_table=20161206194557_6971&wr_no=261420",
+      "url": "https://www.lessoninfo.co.kr/music-jobs/261420",
       "tags": [
         "플루트",
         "음악"
@@ -1113,7 +1412,193 @@
         "플루트",
         "플룻"
       ],
-      "searchText": "인천 검단구 인천 검단구 음악학원에서 파트 피아노 강사님을 모집합니다. 인천 검단구 인천 검단구 음악학원에서 파트 피아노 강사님을 모집합니다. n --> --> 763",
+      "searchText": "인천 검단구 인천 검단구 음악학원에서 파트 피아노 강사님을 모집합니다. 인천 검단구 인천 검단구 음악학원에서 파트 피아노 강사님을 모집합니다. n --> --> 818",
+      "autoCollected": true
+    },
+    {
+      "id": "job_llpond",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "대기중",
+      "isActive": true,
+      "organization": "인천해송초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천해송초등학교병설유치원 방과후 과정 특성화 프로그램 개인위탁 외부 강사 모집 공고",
+      "deadline": "2027-01-12",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천해송초등학교병설유치원 (공립) 예체능강사 2027학년도 인천해송초등학교병설유치원 방과후 과정 특성화 프로그램 개인위탁 외부 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1buzvd5",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천청람초등학교병설유치원 (공립)",
+      "jobType": "예체능강사, 방과후강사, 기타",
+      "title": "2027학년도 인천청람초등학교 병설유치원 방과후 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천청람초등학교병설유치원 (공립) 예체능강사, 방과후강사, 기타 2027학년도 인천청람초등학교 병설유치원 방과후 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ehvkxl",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천정각초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 문화예술교육 칼림바 강사 모집 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-03",
+      "endDate": "2027-12-30",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "칼림바"
+      ],
+      "instrumentTags": [
+        "칼림바"
+      ],
+      "searchText": "인천정각초등학교 (공립) 예체능강사 2027학년도 문화예술교육 칼림바 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_4p5il7",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송천초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천송천초등학교 「송천 1인3악기」 지도강사 채용 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송천초등학교 (공립) 예체능강사 2027학년도 인천송천초등학교 「송천 1인3악기」 지도강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_ykqbps",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신정초등학교병설유치원 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 유치원 방과후 과정 [유아영어,유아음악]특성화프로그램 강사 채용 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신정초등학교병설유치원 (공립) 예체능강사, 기타 2027학년도 유치원 방과후 과정 [유아영어,유아음악]특성화프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_oqz8w9",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-22",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천첨단초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천첨단초등학교병설유치원 방과후 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-27",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-17",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천첨단초등학교병설유치원 (공립) 예체능강사 2027학년도 인천첨단초등학교병설유치원 방과후 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ljpr9x",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "대기중",
+      "isActive": true,
+      "organization": "인천현송초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 현송초등학교병설유치원 방과후 과정 특성화 프로그램 강사 채용 공고",
+      "deadline": "2027-01-12",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천현송초등학교병설유치원 (공립) 예체능강사 2027학년도 현송초등학교병설유치원 방과후 과정 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1c1cchd",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천영종초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "deadline": "2027-01-04",
+      "startDate": "2027-03-02",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천영종초등학교 (공립) 예체능강사 2027학년도 유치원 방과후과정 특성화 프로그램 강사 채용 공고",
       "autoCollected": true
     },
     {
@@ -1145,6 +1630,283 @@
       "autoCollected": true
     },
     {
+      "id": "job_1i4848a",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천건지초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천건지초등학교 외부강사 모집 공고 (기악, 놀이체육, 연극, 코딩)",
+      "deadline": "2026-12-28",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악",
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천건지초등학교 (공립) 예체능강사 2027학년도 인천건지초등학교 외부강사 모집 공고 (기악, 놀이체육, 연극, 코딩)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_5vpvwr",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천원당초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천원당초등학교 윈드오케스트라 강사 모집 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천원당초등학교 (공립) 예체능강사 2027학년도 인천원당초등학교 오케스트라 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1szofpe",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천간재울초등학교 (공립)",
+      "jobType": "예체능강사, 돌봄",
+      "title": "2026학년도 겨울방학 돌봄교실 특별활동 강사 선정 공고",
+      "deadline": "2026-12-28",
+      "startDate": "2027-01-07",
+      "endDate": "2027-02-19",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천간재울초등학교 (공립) 예체능강사, 돌봄 2026학년도 겨울방학 돌봄교실 특별활동 강사 선정 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1i3ajp4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송일초등학교 (공립)",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2027학년도 송일어울림합창단 합창 강사 모집",
+      "deadline": "2026-12-28",
+      "startDate": "2027-03-04",
+      "endDate": "2028-01-06",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송일초등학교 (공립) 시간강사, 예체능강사 2027학년도 송일어울림합창단 합창 강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_r7cdfq",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천부원초등학교 (공립)",
+      "jobType": "예체능강사, 돌봄",
+      "title": "2027학년도 돌봄교실 단체활동 프로그램 강사 모집 공고",
+      "deadline": "2026-12-27",
+      "startDate": "2027-02-01",
+      "endDate": "2028-02-24",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천부원초등학교 (공립) 예체능강사, 돌봄 2027학년도 돌봄교실 단체활동 프로그램 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1iu1qnu",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송원초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 송원초등학교병설유치원 방과후 과정 특성화 프로그램 (유아영어, 창의블럭) 강사 모집",
+      "deadline": "2026-12-27",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-22",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송원초등학교병설유치원 (공립) 예체능강사 2027학년도 송원초등학교병설유치원 방과후 과정 특성화 프로그램 (유아영어, 창의블럭) 강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1dou9y1",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신정초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천신정초등학교 동아리(오케스트라) 강사 채용 공고",
+      "deadline": "2026-12-27",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신정초등학교 (공립) 예체능강사 2027학년도 인천신정초등학교 동아리(오케스트라) 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1xfxzwq",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신정초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 동아리(밴드부) 강사 모집 공고",
+      "deadline": "2026-12-27",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신정초등학교 (공립) 예체능강사 2027학년도 동아리(밴드부) 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_qd39g2",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천예술고등학교 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 중등예술영재교육원 영재강사 모집 공고(음악)",
+      "deadline": "2026-12-27",
+      "startDate": "2027-04-01",
+      "endDate": "2027-11-30",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천예술고등학교 (공립) 예체능강사, 기타 2027학년도 중등예술영재교육원 영재강사 모집 공고(음악)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_wlz7e2",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천은송초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천은송초등학교 병설유치원 방과후과정 특성화 프로그램 (창의블럭) 강사 채용 공고",
+      "deadline": "2026-12-24",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-25",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천은송초등학교병설유치원 (공립) 예체능강사 2027학년도 인천은송초등학교 병설유치원 방과후과정 특성화 프로그램 (창의블럭) 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_166xa34",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천아라꿈유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "(긴급)인천아라꿈유치원 방과후과정 특성화 활동강사 채용 공고",
+      "deadline": "2026-12-24",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천아라꿈유치원 (공립) 예체능강사 (긴급)인천아라꿈유치원 방과후과정 특성화 활동강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1dgyh0t",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천도림초등학교병설유치원 (공립)",
+      "jobType": "예체능강사, 방과후강사, 기타",
+      "title": "2027 인천도림초등학교 병설유치원 방과후 과정 특성화활동 강사 채용 공고",
+      "deadline": "2026-12-23",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천도림초등학교병설유치원 (공립) 예체능강사, 방과후강사, 기타 2027 인천도림초등학교 병설유치원 방과후 과정 특성화활동 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
       "id": "sen_116656",
       "source": "서울교육일자리포털",
       "sourceId": "sen",
@@ -1168,6 +1930,144 @@
         "음악"
       ],
       "searchText": "금성초등학교 2027 금성초 방과후강사 모집공고(음악줄넘기, 기초과학) 음악줄넘기, 기초과학",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1jbsp9x",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-18",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송천초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 송천 오케스트라 지도 강사 모집 및 채용 공고",
+      "deadline": "2026-12-24",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송천초등학교 (공립) 예체능강사 2027학년도 송천 오케스트라 지도 강사 모집 및 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_tzze07",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-18",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천영종초등학교 (공립)",
+      "jobType": "예체능강사, 방과후강사, 돌봄, 기타",
+      "title": "2027학년도 인천영종초 초등돌봄교실 특기적성 강사 모집 재공고(호기심과학부)",
+      "deadline": "2026-12-22",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천영종초등학교 (공립) 예체능강사, 방과후강사, 돌봄, 기타 2027학년도 인천영종초 초등돌봄교실 특기적성 강사 모집 재공고(호기심과학부)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_li8hba",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-17",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천윤슬초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천윤슬초등학교병설유치원 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-23",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-23",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천윤슬초등학교병설유치원 (공립) 예체능강사 2027학년도 인천윤슬초등학교병설유치원 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_m8d2sx",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-17",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천연송초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 『연송 오케스트라 파트별 강사 모집 공고』",
+      "deadline": "2026-12-23",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천연송초등학교 (공립) 예체능강사 2027학년도 『연송 오케스트라 파트별 강사 모집 공고』",
+      "autoCollected": true
+    },
+    {
+      "id": "job_hrjp35",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-17",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천구산초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천구산초등학교 문·예·체 교육 강사 모집 공고",
+      "deadline": "2026-12-23",
+      "startDate": "2026-03-01",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천구산초등학교 (공립) 예체능강사 2027학년도 인천구산초등학교 문·예·체 교육 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1vsnt5d",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-17",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천도담초등학교병설유치원 (공립)",
+      "jobType": "외국어전문강사, 예체능강사",
+      "title": "2027학년도 유치원 방과후 과정 특성화 프로그램 놀이영어(외국인), 유아체육 개인위탁 외부강사 모집",
+      "deadline": "2026-12-21",
+      "startDate": "2027-03-15",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천도담초등학교병설유치원 (공립) 외국어전문강사, 예체능강사 2027학년도 유치원 방과후 과정 특성화 프로그램 놀이영어(외국인), 유아체육 개인위탁 외부강사 모집",
       "autoCollected": true
     },
     {
@@ -1196,7 +2096,195 @@
       "matchedKeywords": [
         "리코더"
       ],
-      "searchText": "한여울초등학교 2027학년 문화 예술 강사 모집 안내 오카리나, 리코더, 사물놀이 강사 한여울초등학교 031-365-0826 등록일 : 2026/12/16 조회수 : 1215 2027학년 문화 예술 강사 모집 안내 모집정보 시급 경력무관 | 시흥시 채용인원 3 접수기간 2027/02/22 ~ 2027/03/04 채용기간 2027/04/01 ~ 2027/11/30 직무분야 오카리나, 리코더, 사물놀이 강사 상세보기",
+      "searchText": "한여울초등학교 2027학년 문화 예술 강사 모집 안내 오카리나, 리코더, 사물놀이 강사 한여울초등학교 031-365-0826 등록일 : 2026/12/16 조회수 : 1243 2027학년 문화 예술 강사 모집 안내 모집정보 시급 경력무관 | 시흥시 채용인원 3 접수기간 2027/02/22 ~ 2027/03/04 채용기간 2027/04/01 ~ 2027/11/30 직무분야 오카리나, 리코더, 사물놀이 강사 상세보기",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1otlnqa",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-16",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천대중예술고등학교 (공립)",
+      "jobType": "시간강사, 예체능강사, 기타",
+      "title": "2027학년도 인천대중예술고등학교 전공실기강사 및 산학겸임교사 채용 공고",
+      "deadline": "2026-12-29",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천대중예술고등학교 (공립) 시간강사, 예체능강사, 기타 2027학년도 인천대중예술고등학교 전공실기강사 및 산학겸임교사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1jg9ixj",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-15",
+      "recruitStatus": "모집중",
+      "isActive": true,
+      "organization": "인천예술고등학교 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 중등예술영재교육원 영재강사 모집 공고(무용)",
+      "deadline": "2026-12-31",
+      "startDate": "2027-04-01",
+      "endDate": "2027-11-30",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "무용"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천예술고등학교 (공립) 예체능강사, 기타 2027학년도 중등예술영재교육원 영재강사 모집 공고(무용)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1md2zy4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-15",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천예송유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천예송유치원 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-20",
+      "startDate": "2027-04-01",
+      "endDate": "2028-02-11",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천예송유치원 (공립) 예체능강사 2027학년도 인천예송유치원 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_167k6yv",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천문학초등학교 (공립)",
+      "jobType": "예체능강사, 방과후강사",
+      "title": "2027학년도 문화예술교육 프로그램 강사 모집 공고(오카리나,컵타,우쿨렐레,칼림바,밴드부)",
+      "deadline": "2026-12-22",
+      "startDate": "2027-04-01",
+      "endDate": "2027-12-15",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "우쿨렐레",
+        "칼림바"
+      ],
+      "instrumentTags": [
+        "우쿨렐레",
+        "칼림바"
+      ],
+      "searchText": "인천문학초등학교 (공립) 예체능강사, 방과후강사 2027학년도 문화예술교육 프로그램 강사 모집 공고(오카리나,컵타,우쿨렐레,칼림바,밴드부)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_sks5db",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천경연초등학교 (공립)",
+      "jobType": "예체능강사, 방과후강사, 돌봄",
+      "title": "인천경연초 2027학년도 초등돌봄교실 특기적성프로그램 강사 모집 공고",
+      "deadline": "2026-12-21",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천경연초등학교 (공립) 예체능강사, 방과후강사, 돌봄 인천경연초 2027학년도 초등돌봄교실 특기적성프로그램 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_147jc64",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천원당초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천원당초 윈드오케스트라 지휘자 모집 공고",
+      "deadline": "2026-12-21",
+      "startDate": "2027-03-02",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천원당초등학교 (공립) 예체능강사 2027학년도 인천원당초 오케스트라 지휘자 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1diw6j5",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천용학초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 방과후 과정 특성화 프로그램 개인위탁 공고",
+      "deadline": "2026-12-18",
+      "startDate": "2027-03-08",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천용학초등학교병설유치원 (공립) 예체능강사 2027학년도 유치원 방과후 과정 특성화 프로그램 개인위탁 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_10h0s36",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천고잔초등학교 (공립)",
+      "jobType": "예체능강사, 방과후강사",
+      "title": "2027학년도 인천고잔초등학교 밴드부 개인위탁 외부강사 모집 공고",
+      "deadline": "2026-12-18",
+      "startDate": "2027-03-02",
+      "endDate": "2028-01-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천고잔초등학교 (공립) 예체능강사, 방과후강사 2027학년도 인천고잔초등학교 밴드부 개인위탁 외부강사 모집 공고",
       "autoCollected": true
     },
     {
@@ -1226,7 +2314,398 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 검단구 김포 풍무동 음악학원 바이올린, 플루트 선생님 모십니다. 경기 김포시 인천 검단구 인천 계양구 김포 풍무동 음악학원 바이올린, 플루트 선생님 모십니다. 12.14 343",
+      "searchText": "인천 검단구 김포 풍무동 음악학원 바이올린, 플루트 선생님 모십니다. 경기 김포시 인천 검단구 인천 계양구 김포 풍무동 음악학원 바이올린, 플루트 선생님 모십니다. 12.14 347",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1vzfdx8",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천구월유치원 (공립)",
+      "jobType": "외국어전문강사, 예체능강사",
+      "title": "2027학년도 인천구월유치원 방과후 특성화(유아체육,유아영어) 강사 채용 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-08",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천구월유치원 (공립) 외국어전문강사, 예체능강사 2027학년도 인천구월유치원 방과후 특성화(유아체육,유아영어) 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_jjt696",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천대중예술고등학교 (공립)",
+      "jobType": "시간강사, 예체능강사, 방과후강사, 기타",
+      "title": "2027학년도 대중예술영재교육원 강사 채용 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-04-01",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천대중예술고등학교 (공립) 시간강사, 예체능강사, 방과후강사, 기타 2027학년도 대중예술영재교육원 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_15a69d0",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천화전유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 화전유치원 방과후 과정 특성화강사 모집 (영어, 체육)",
+      "deadline": "2026-12-17",
+      "startDate": "2027-04-01",
+      "endDate": "2028-01-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천화전유치원 (공립) 예체능강사 2027학년도 화전유치원 방과후 과정 특성화강사 모집 (영어, 체육)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1kd2b6k",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천화전유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천화전유치원 특수학급 종일제 특성화 활동 강사(오르프) 채용공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-04-01",
+      "endDate": "2028-01-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천화전유치원 (공립) 예체능강사 2027학년도 인천화전유치원 특수학급 종일제 특성화 활동 강사(오르프) 채용공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_nkahyo",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천검단호수초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천검단호수초등학교병설유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-22",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천검단호수초등학교병설유치원 (공립) 예체능강사 2027학년도 인천검단호수초등학교병설유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1dp9zjq",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송일초등학교 (공립)",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2027 송일오케스트라 지휘자 및 파트별 강사 모집 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-02",
+      "endDate": "2028-01-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송일초등학교 (공립) 시간강사, 예체능강사 2027 송일오케스트라 지휘자 및 파트별 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1bw0xas",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-11",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천명선초등학교 (공립)",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2027학년도 1인3악기 강사 채용공고",
+      "deadline": "2026-12-16",
+      "startDate": "2027-03-02",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천명선초등학교 (공립) 시간강사, 예체능강사 2027학년도 1인3악기 강사 채용공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ik3cow",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "원당중학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "원당중학교 학교운동부지도자(탁구) 채용 공고",
+      "deadline": "2026-12-21",
+      "startDate": "2027-01-01",
+      "endDate": "2027-02-28",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "원당중학교 (공립) 예체능강사 원당중학교 학교운동부지도자(탁구) 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_ymea4u",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인성초등학교 (사립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 인성초 3~4학년 음악교실(악기 및 합창) 프로그램 위탁 강사 모집",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-01",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인성초등학교 (사립) 예체능강사, 기타 2027학년도 인성초 3~4학년 음악교실(악기 및 합창) 프로그램 위탁 강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_129evgj",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천가원초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 방과후 과정 특성화 프로그램 강사 채용",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-16",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천가원초등학교병설유치원 (공립) 예체능강사 2027학년도 유치원 방과후 과정 특성화 프로그램 강사 채용",
+      "autoCollected": true
+    },
+    {
+      "id": "job_15dp28j",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송일초등학교 (공립)",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2027 송일오케스트라 지휘자 및 파트별 강사 모집 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-02",
+      "endDate": "2028-01-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송일초등학교 (공립) 시간강사, 예체능강사 2027 송일오케스트라 지휘자 및 파트별 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_6yeh3s",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천검단꿈유치원 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 유치원 방과후과정 특성화 활동 외부강사 모집 공고",
+      "deadline": "2026-12-16",
+      "startDate": "2027-03-15",
+      "endDate": "2028-02-11",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천검단꿈유치원 (공립) 예체능강사, 기타 2027학년도 유치원 방과후과정 특성화 활동 외부강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_syoumz",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송도꿈유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천송도꿈유치원 방과후 특성화(유아체육) 강사 공고",
+      "deadline": "2026-12-16",
+      "startDate": "2027-03-29",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송도꿈유치원 (공립) 예체능강사 2027학년도 인천송도꿈유치원 방과후 특성화(유아체육) 강사 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_13xhgvq",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천대정초등학교 (공립)",
+      "jobType": "시간강사, 예체능강사, 돌봄",
+      "title": "2027학년도 초등방과후.돌봄(오후돌봄교실) 특기적성 프로그램 강사 모집 공고",
+      "deadline": "2026-12-16",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-17",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천대정초등학교 (공립) 시간강사, 예체능강사, 돌봄 2027학년도 초등방과후.돌봄(오후돌봄교실) 특기적성 프로그램 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_wllrm9",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천아라꿈유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천아라꿈유치원 방과후과정 특성화 프로그램 강사 채용공고",
+      "deadline": "2026-12-15",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천아라꿈유치원 (공립) 예체능강사 2027학년도 인천아라꿈유치원 방과후과정 특성화 프로그램 강사 채용공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1hpbu9n",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천연송초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027 연송초 문화예술강사 모집",
+      "deadline": "2026-12-14",
+      "startDate": "2027-03-01",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천연송초등학교 (공립) 예체능강사 2027 연송초 문화예술강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1gl8ycm",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-09",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천부마초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-15",
+      "startDate": "2027-03-09",
+      "endDate": "2026-12-15",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천부마초등학교병설유치원 (공립) 예체능강사 2027학년도 유치원 특성화 프로그램 강사 채용 공고",
       "autoCollected": true
     },
     {
@@ -1261,6 +2740,214 @@
       "autoCollected": true
     },
     {
+      "id": "job_1g2d5yi",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-08",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천은송초등학교병설유치원 (공립)",
+      "jobType": "외국어전문강사, 예체능강사",
+      "title": "2027학년도 인천은송초등학교 병설유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-15",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-25",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천은송초등학교병설유치원 (공립) 외국어전문강사, 예체능강사 2027학년도 인천은송초등학교 병설유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_eaixef",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-08",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신송초등학교병설유치원 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 신송초병설유치원 방과후 과정 특성화 활동 강사 채용 공고",
+      "deadline": "2026-12-14",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신송초등학교병설유치원 (공립) 예체능강사, 기타 2027학년도 신송초병설유치원 방과후 과정 특성화 활동 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ocqt60",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-07",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천연송초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천연송초등학교 YES밴드 지도 강사 채용 공고",
+      "deadline": "2026-12-17",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천연송초등학교 (공립) 예체능강사 2027학년도 인천연송초등학교 yes밴드 지도 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1s0iyj6",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-07",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천연학초등학교병설유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 유치원 방과후 과정 특성화(영어,음악,체육) 프로그램 강사 채용",
+      "deadline": "2026-12-13",
+      "startDate": "2027-03-15",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악",
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천연학초등학교병설유치원 (공립) 예체능강사 2027학년도 유치원 방과후 과정 특성화(영어,음악,체육) 프로그램 강사 채용",
+      "autoCollected": true
+    },
+    {
+      "id": "job_12asq49",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-07",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천푸른빛유치원 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천푸른빛유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "deadline": "2026-12-11",
+      "startDate": "2027-03-02",
+      "endDate": "2028-02-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천푸른빛유치원 (공립) 예체능강사 2027학년도 인천푸른빛유치원 방과후과정 특성화 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1gfcuys",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-07",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신석초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 인천신석초등학교 문화예술 분야 협력수업 강사 채용 공고",
+      "deadline": "2026-12-11",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신석초등학교 (공립) 예체능강사 2027학년도 인천신석초등학교 문화예술 분야 협력수업 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_9f0yc6",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-04",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천가석초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027학년도 문화예술교육활동 지원 외부강사(실로폰 및 오카리나) 공고",
+      "deadline": "2026-12-14",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천가석초등학교 (공립) 예체능강사 2027학년도 문화예술교육활동 지원 외부강사(실로폰 및 오카리나) 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1r6ia8i",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-03",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송천초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2026 송천초 겨울방학 학교 특색 합창부 강사 채용 공고",
+      "deadline": "2026-12-10",
+      "startDate": "2027-01-11",
+      "endDate": "2027-02-05",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송천초등학교 (공립) 예체능강사 2026 송천초 겨울방학 학교 특색 합창부 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1aqioi6",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-03",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천소양초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "2027 인천소양초 문화예술교육 강사 채용",
+      "deadline": "2026-12-10",
+      "startDate": "2027-03-02",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천소양초등학교 (공립) 예체능강사 2027 인천소양초 문화예술교육 강사 채용",
+      "autoCollected": true
+    },
+    {
       "id": "lessoninfo_260754",
       "source": "레슨인포",
       "sourceId": "lessoninfo",
@@ -1286,7 +2973,99 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 바이올린 플루트 선생님 모십니다 인천 연수구 바이올린 플루트 선생님 모십니다 12.03 421",
+      "searchText": "인천 연수구 바이올린 플루트 선생님 모십니다 인천 연수구 바이올린 플루트 선생님 모십니다 12.03 422",
+      "autoCollected": true
+    },
+    {
+      "id": "job_15rh8vf",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-02",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천광역시서부교육지원청",
+      "jobType": "예체능강사, 방과후강사, 기타",
+      "title": "2027학년도 서부 거점형 늘봄센터 단체활동 프로그램 지도강사 모집 공고",
+      "deadline": "2026-12-10",
+      "startDate": "2027-03-02",
+      "endDate": "2028-02-24",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천광역시서부교육지원청 예체능강사, 방과후강사, 기타 2027학년도 서부 거점형 늘봄센터 단체활동 프로그램 지도강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_n0iu0b",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-02",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천정각초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "인천정각초등학교 문화예술교육 강사 모집 공고",
+      "deadline": "2026-12-08",
+      "startDate": "2027-03-02",
+      "endDate": "2027-12-30",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천정각초등학교 (공립) 예체능강사 인천정각초등학교 문화예술교육 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ba6sx4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-12-01",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천예일고등학교 (공립)",
+      "jobType": "시간강사, 예체능강사, 방과후강사, 기타",
+      "title": "2027학년도 인천예일고 미술과 정규교육과정 및 방과후학교 실기강사 채용",
+      "deadline": "2026-12-08",
+      "startDate": "2027-03-01",
+      "endDate": "2028-02-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "미술"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천예일고등학교 (공립) 시간강사, 예체능강사, 방과후강사, 기타 2027학년도 인천예일고 미술과 정규교육과정 및 방과후학교 실기강사 채용",
+      "autoCollected": true
+    },
+    {
+      "id": "job_298ec8",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-11-30",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천인주초등학교 (공립)",
+      "jobType": "예체능강사",
+      "title": "인천인주초등학교 문화예술교육 지도 강사 모집",
+      "deadline": "2026-12-04",
+      "startDate": "2027-03-01",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천인주초등학교 (공립) 예체능강사 인천인주초등학교 문화예술교육 지도 강사 모집",
       "autoCollected": true
     },
     {
@@ -1316,7 +3095,76 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "서초구립 한우리정보문화센터 종료 (복사) 2026 서초한우리오케스트라 직업연주자 선발 서울 서초구 서초구립 한우리정보문화센터 종료 (복사) 2026 서초한우리오케스트라 직업연주자 선발 경력무관 고등학교 서울 서초구 남부순환로340길 15 (서초동) 연봉 0원 ~ 0원 계약직 주5일 채용시까지 2026-11-23 등록 562",
+      "searchText": "서초구립 한우리정보문화센터 종료 (복사) 2026 서초한우리오케스트라 직업연주자 선발 서울 서초구 서초구립 한우리정보문화센터 종료 (복사) 2026 서초한우리오케스트라 직업연주자 선발 경력무관 고등학교 서울 서초구 남부순환로340길 15 (서초동) 연봉 0원 ~ 0원 계약직 주5일 채용시까지 2026-11-23 등록 566",
+      "autoCollected": true
+    },
+    {
+      "id": "job_8bq6lm",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-11-20",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송담초등학교 (공립)",
+      "jobType": "예체능강사, 돌봄, 기타",
+      "title": "2026학년도 인천송담초등학교 초등돌봄교실 겨울방학 중 특강(토탈공예) 강사 모집 공고",
+      "deadline": "2026-11-27",
+      "startDate": "2027-01-06",
+      "endDate": "2027-02-23",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "미술"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송담초등학교 (공립) 예체능강사, 돌봄, 기타 2026학년도 인천송담초등학교 초등돌봄교실 겨울방학 중 특강(토탈공예) 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_12gcnmb",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-11-20",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천영종초등학교 (공립)",
+      "jobType": "예체능강사, 돌봄, 기타",
+      "title": "2027학년도 인천영종초 초등돌봄교실 특기적성 강사 모집 공고",
+      "deadline": "2026-11-26",
+      "startDate": "2027-03-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천영종초등학교 (공립) 예체능강사, 돌봄, 기타 2027학년도 인천영종초 초등돌봄교실 특기적성 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_avvqr9",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-11-19",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천왕길초등학교 (공립)",
+      "jobType": "예체능강사, 기타",
+      "title": "2027학년도 왕길초등학교 초등돌봄교실 특기적성 프로그램 외부강사 채용공고",
+      "deadline": "2026-11-27",
+      "startDate": "2027-03-08",
+      "endDate": "2028-02-24",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천왕길초등학교 (공립) 예체능강사, 기타 2027학년도 왕길초등학교 초등돌봄교실 특기적성 프로그램 외부강사 채용공고",
       "autoCollected": true
     },
     {
@@ -1346,7 +3194,168 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 인천 송도2동 음악학원에서 플루트 선생님을 구인하고 있습니다 인천 연수구 인천 송도2동 음악학원에서 플루트 선생님을 구인하고 있습니다 11.01 415",
+      "searchText": "인천 연수구 인천 송도2동 음악학원에서 플루트 선생님을 구인하고 있습니다 인천 연수구 인천 송도2동 음악학원에서 플루트 선생님을 구인하고 있습니다 11.01 417",
+      "autoCollected": true
+    },
+    {
+      "id": "job_26wzx1",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-27",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "강화여자중학교",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2026학년도 3학년 (축제) 뮤지컬 강사님 채용",
+      "deadline": "2026-11-02",
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-24",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "강화여자중학교 시간강사, 예체능강사 2026학년도 3학년 (축제) 뮤지컬 강사님 채용",
+      "autoCollected": true
+    },
+    {
+      "id": "job_j1z3yd",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-21",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천예술고등학교",
+      "jobType": "시간강사, 예체능강사, 방과후강사",
+      "title": "2027학년도 무용과 실기강사 임용 공고",
+      "deadline": "2026-11-18",
+      "startDate": "2027-03-02",
+      "endDate": "2027-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "무용"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천예술고등학교 시간강사, 예체능강사, 방과후강사 2027학년도 무용과 실기강사 임용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_6mwtur",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-20",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신월초등학교",
+      "jobType": "예체능강사",
+      "title": "2026 인천신월초등학교 독서코칭 강사 선발",
+      "deadline": "2026-10-26",
+      "startDate": "2026-11-09",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신월초등학교 예체능강사 2026 인천신월초등학교 독서코칭 강사 선발",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1058cti",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-15",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천양촌중학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 인천양촌중학교 모두다 문화예술교육 지원사업 외부강사 위촉 공고",
+      "deadline": "2026-10-21",
+      "startDate": "2026-11-05",
+      "endDate": "2026-12-04",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천양촌중학교 예체능강사 2026학년도 인천양촌중학교 모두다 문화예술교육 지원사업 외부강사 위촉 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_57es7j",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천구월서초등학교",
+      "jobType": "예체능강사",
+      "title": "인천구월서초등학교 외부 강사 위촉 공고(독서교육 1명)",
+      "deadline": "2026-10-16",
+      "startDate": "2026-10-19",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천구월서초등학교 예체능강사 인천구월서초등학교 외부 강사 위촉 공고(독서교육 1명)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_x4icbu",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-13",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "영종유치원",
+      "jobType": "예체능강사",
+      "title": "2026학년도 방과후과정 특성화 프로그램 개인위탁 외부강사 채용계획 공고",
+      "deadline": "2026-10-16",
+      "startDate": "2026-11-02",
+      "endDate": "2027-01-29",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "영종유치원 예체능강사 2026학년도 방과후과정 특성화 프로그램 개인위탁 외부강사 채용계획 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_4wcr7z",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-12",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천구월서초등학교",
+      "jobType": "예체능강사",
+      "title": "[2차 공고] 인천구월서초등학교 외부 강사 위촉 공고(일본어교육 1명)",
+      "deadline": "2026-10-14",
+      "startDate": "2026-11-02",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천구월서초등학교 예체능강사 [2차 공고] 인천구월서초등학교 외부 강사 위촉 공고(일본어교육 1명)",
       "autoCollected": true
     },
     {
@@ -1406,7 +3415,30 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "음악공감센터 바이올린,첼로,플루트 선생님 모십니다. 인천광역시 미추홀구 음악공감센터 마감 바이올린,첼로,플루트 선생님 모십니다. 경력무관 학력무관 인천광역시 미추홀구 한나루로 563 시급 25,000원 ~ 0원 정규직 주5일 채용시까지 2026-10-02 등록 152",
+      "searchText": "음악공감센터 바이올린,첼로,플루트 선생님 모십니다. 인천광역시 미추홀구 음악공감센터 마감 바이올린,첼로,플루트 선생님 모십니다. 경력무관 학력무관 인천광역시 미추홀구 한나루로 563 시급 25,000원 ~ 0원 정규직 주5일 채용시까지 2026-10-02 등록 153",
+      "autoCollected": true
+    },
+    {
+      "id": "job_k1kxe8",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-10-01",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천송현초등학교병설유치원",
+      "jobType": "예체능강사",
+      "title": "2026년도 인천송현초등학교병설유치원 방과후과정 특성화강사 채용 공고",
+      "deadline": "2026-10-06",
+      "startDate": "2026-10-14",
+      "endDate": "2027-02-19",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천송현초등학교병설유치원 예체능강사 2026년도 인천송현초등학교병설유치원 방과후과정 특성화강사 채용 공고",
       "autoCollected": true
     },
     {
@@ -1468,6 +3500,29 @@
       "autoCollected": true
     },
     {
+      "id": "job_smnx6n",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-23",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천승학초등학교",
+      "jobType": "예체능강사",
+      "title": "인천승학초 2026학년도 2학기 창의적체험활동 동아리활동(합주부) 강사 모집 공고",
+      "deadline": "2026-09-27",
+      "startDate": "2026-10-02",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "관악·오케스트라"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천승학초등학교 예체능강사 인천승학초 2026학년도 2학기 창의적체험활동 동아리활동(합주부) 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
       "id": "artmore_95068",
       "source": "아트모아",
       "sourceId": "artmore",
@@ -1494,7 +3549,30 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "서초구립 한우리정보문화센터 2026 서초한우리오케스트라 직업연주자 선발 서울 서초구 서초구립 한우리정보문화센터 진행중 2026 서초한우리오케스트라 직업연주자 선발 경력무관 고등학교 서울 서초구 남부순환로340길 15 (서초동) 연봉 0원 ~ 0원 계약직 주5일 채용시까지 2026-09-22 등록 2209",
+      "searchText": "서초구립 한우리정보문화센터 2026 서초한우리오케스트라 직업연주자 선발 서울 서초구 서초구립 한우리정보문화센터 진행중 2026 서초한우리오케스트라 직업연주자 선발 경력무관 고등학교 서울 서초구 남부순환로340길 15 (서초동) 연봉 0원 ~ 0원 계약직 주5일 채용시까지 2026-09-22 등록 2213",
+      "autoCollected": true
+    },
+    {
+      "id": "job_r9kbnz",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-18",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천완정초등학교",
+      "jobType": "시간강사, 예체능강사",
+      "title": "2026학년도 6학년 문화예술(영상 제작) 강사 채용 공고",
+      "deadline": "2026-10-01",
+      "startDate": "2026-10-06",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "영상"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천완정초등학교 시간강사, 예체능강사 2026학년도 6학년 문화예술(영상 제작) 강사 채용 공고",
       "autoCollected": true
     },
     {
@@ -1524,7 +3602,30 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "연수문화원 연수문화원 문화학교 강사 모집(플루트, 통기타,라인댄스 인천 연수구 회사명/정보제공처 채용공고명/담당업무/지원자격 근무조건 등록/마감일 조회수 연수문화원 마감 연수문화원 문화학교 강사 모집(플루트, 통기타,라인댄스 경력무관 고등학교 인천 연수구 비류대로 299 (청학동) 월급 0원 ~ 0원 프리랜서 주1일 마감 2026-09-16 등록 2026-10-23 마감 700",
+      "searchText": "연수문화원 연수문화원 문화학교 강사 모집(플루트, 통기타,라인댄스 인천 연수구 회사명/정보제공처 채용공고명/담당업무/지원자격 근무조건 등록/마감일 조회수 연수문화원 마감 연수문화원 문화학교 강사 모집(플루트, 통기타,라인댄스 경력무관 고등학교 인천 연수구 비류대로 299 (청학동) 월급 0원 ~ 0원 프리랜서 주1일 마감 2026-09-16 등록 2026-10-23 마감 702",
+      "autoCollected": true
+    },
+    {
+      "id": "job_158f0qk",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-14",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천논현초등학교",
+      "jobType": "예체능강사",
+      "title": "인천논현초등학교 학교스포츠클럽 지도강사 모집 공고",
+      "deadline": "2026-09-18",
+      "startDate": "2026-09-28",
+      "endDate": "2026-12-18",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "스포츠"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천논현초등학교 예체능강사 인천논현초등학교 학교스포츠클럽 지도강사 모집 공고",
       "autoCollected": true
     },
     {
@@ -1583,7 +3684,78 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 인천 부평구 대형음악학원 플루트강사샘 모집해요. 인천 부평구 경기 부천시 인천 계양구 인천 부평구 대형음악학원 플루트강사샘 모집해요. 09.13 588",
+      "searchText": "인천 부평구 인천 부평구 대형음악학원 플루트강사샘 모집해요. 인천 부평구 경기 부천시 인천 계양구 인천 부평구 대형음악학원 플루트강사샘 모집해요. 09.13 589",
+      "autoCollected": true
+    },
+    {
+      "id": "job_puyhpm",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천주원초등학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 인천주원초등학교 특수학급 우쿨렐레 강사 모집 공고",
+      "deadline": "2026-09-17",
+      "startDate": "2026-10-01",
+      "endDate": "2026-12-10",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "우쿨렐레"
+      ],
+      "instrumentTags": [
+        "우쿨렐레"
+      ],
+      "searchText": "인천주원초등학교 예체능강사 2026학년도 인천주원초등학교 특수학급 우쿨렐레 강사 모집 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_1ee2eh",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-10",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "용현여자중학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 2학기 전일제 특수학급 배치 학생 지원 프로그램 강사 공고문",
+      "deadline": "2026-09-15",
+      "startDate": "2026-09-17",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "용현여자중학교 예체능강사 2026학년도 2학기 전일제 특수학급 배치 학생 지원 프로그램 강사 공고문",
+      "autoCollected": true
+    },
+    {
+      "id": "job_bt3jhr",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-08",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "상인천초등학교",
+      "jobType": "예체능강사, 기타",
+      "title": "2026 상인천초 특수학급 푸드아트(요리및제빵) 프로그램 강사 채용 공고",
+      "deadline": "2026-09-14",
+      "startDate": "2026-09-22",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "상인천초등학교 예체능강사, 기타 2026 상인천초 특수학급 푸드아트(요리및제빵) 프로그램 강사 채용 공고",
       "autoCollected": true
     },
     {
@@ -1613,6 +3785,144 @@
       "autoCollected": true
     },
     {
+      "id": "job_1f00nea",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-03",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천동방중학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 인천동방중학교 학교예술동아리 강사(밴드부) 채용 공고",
+      "deadline": "2026-09-08",
+      "startDate": "2026-09-16",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천동방중학교 예체능강사 2026학년도 인천동방중학교 학교예술동아리 강사(밴드부) 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_gd2zat",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-03",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천동방중학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 인천동방중학교 1학생 1예체능 음악 협력 강사(통기타) 채용 공고",
+      "deadline": "2026-09-08",
+      "startDate": "2026-09-21",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "음악"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천동방중학교 예체능강사 2026학년도 인천동방중학교 1학생 1예체능 음악 협력 강사(통기타) 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_bo6wvk",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-02",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천관교초등학교",
+      "jobType": "예체능강사",
+      "title": "전일제 특수학급 학생 대상 미술치료 강사 모집",
+      "deadline": "2026-09-07",
+      "startDate": "2026-09-14",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "미술"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천관교초등학교 예체능강사 전일제 특수학급 학생 대상 미술치료 강사 모집",
+      "autoCollected": true
+    },
+    {
+      "id": "job_16kzui4",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-09-02",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "강남영상미디어고등학교",
+      "jobType": "예체능강사, 기타",
+      "title": "2026학년도 2학기 전일제 특수학급 배치 특수교육대상학생 지원 프로그램 강사 채용 공고(긴급)",
+      "deadline": "2026-09-04",
+      "startDate": "2026-09-09",
+      "endDate": "2026-12-31",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "영상"
+      ],
+      "instrumentTags": [],
+      "searchText": "강남영상미디어고등학교 예체능강사, 기타 2026학년도 2학기 전일제 특수학급 배치 특수교육대상학생 지원 프로그램 강사 채용 공고(긴급)",
+      "autoCollected": true
+    },
+    {
+      "id": "job_m3cuzz",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-08-28",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천새말초등학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 교육 연극 프로그램 강사 채용 공고",
+      "deadline": "2026-09-01",
+      "startDate": "2026-09-09",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천새말초등학교 예체능강사 2026학년도 교육 연극 프로그램 강사 채용 공고",
+      "autoCollected": true
+    },
+    {
+      "id": "job_11lvchu",
+      "source": "인천교육청",
+      "sourceId": "ice",
+      "sourceItemId": "",
+      "postedAt": "2026-08-27",
+      "recruitStatus": "모집종료",
+      "isActive": false,
+      "organization": "인천신현북초등학교",
+      "jobType": "예체능강사",
+      "title": "2026학년도 1학년 문예체수업 강사 2차 모집 공고",
+      "deadline": "2026-09-01",
+      "startDate": "2026-09-11",
+      "endDate": "",
+      "region": "인천",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981",
+      "tags": [
+        "기타 예체능"
+      ],
+      "instrumentTags": [],
+      "searchText": "인천신현북초등학교 예체능강사 2026학년도 1학년 문예체수업 강사 2차 모집 공고",
+      "autoCollected": true
+    },
+    {
       "id": "lessoninfo_256166",
       "source": "레슨인포",
       "sourceId": "lessoninfo",
@@ -1639,7 +3949,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 인천 검단신도시 아라역인근 대형음악학원에서 플루트강사샘 채용해… 인천 서해구 인천 검단신도시 아라역인근 대형음악학원에서 플루트강사샘 채용해… 08.04 629",
+      "searchText": "인천 서해구 인천 검단신도시 아라역인근 대형음악학원에서 플루트강사샘 채용해… 인천 서해구 인천 검단신도시 아라역인근 대형음악학원에서 플루트강사샘 채용해… 08.04 632",
       "autoCollected": true
     },
     {
@@ -1756,7 +4066,7 @@
         "플루트",
         "플룻"
       ],
-      "searchText": "인천 남동구 플루트 선생님 모집합니다. 플루트 인천 남동구 인천 미추홀구 인천 연수구 플루트 선생님 모집합니다. 플루트 07.16 871",
+      "searchText": "인천 남동구 플루트 선생님 모집합니다. 플루트 인천 남동구 인천 미추홀구 인천 연수구 플루트 선생님 모집합니다. 플루트 07.16 873",
       "autoCollected": true
     },
     {
@@ -1785,7 +4095,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 계양구 신중동 플랫 선생님 모십니다 인천 계양구 경기 부천시 신중동 플랫 선생님 모십니다 07.07 787",
+      "searchText": "인천 계양구 신중동 플랫 선생님 모십니다 인천 계양구 경기 부천시 신중동 플랫 선생님 모십니다 07.07 788",
       "autoCollected": true
     },
     {
@@ -1814,7 +4124,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 06.23 711",
+      "searchText": "인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 06.23 716",
       "autoCollected": true
     },
     {
@@ -1843,7 +4153,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 06.19 695",
+      "searchText": "인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 인천 서해구 인천 서구 청라동에서 플루트 선생님 모십니다. 06.19 696",
       "autoCollected": true
     },
     {
@@ -1930,7 +4240,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "하트하트아트앤컬쳐 발달장애인 연주자 정규직 직원 채용 공고 서울 송파구 하트하트아트앤컬쳐 마감 발달장애인 연주자 정규직 직원 채용 공고 경력무관 고등학교 서울 송파구 송이로23길 34 (가락동) 월급 0원 ~ 0원 정규직 주5일 마감 2026-04-30 등록 2026-05-08 마감 722",
+      "searchText": "하트하트아트앤컬쳐 발달장애인 연주자 정규직 직원 채용 공고 서울 송파구 하트하트아트앤컬쳐 마감 발달장애인 연주자 정규직 직원 채용 공고 경력무관 고등학교 서울 송파구 송이로23길 34 (가락동) 월급 0원 ~ 0원 정규직 주5일 마감 2026-04-30 등록 2026-05-08 마감 724",
       "autoCollected": true
     },
     {
@@ -1959,7 +4269,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 북콘서트 연주자 구인(고정연주자-바이올린,첼로,피아노,플루트) 인천 연수구 북콘서트 연주자 구인(고정연주자-바이올린,첼로,피아노,플루트) 04.11 1,467",
+      "searchText": "인천 연수구 북콘서트 연주자 구인(고정연주자-바이올린,첼로,피아노,플루트) 인천 연수구 북콘서트 연주자 구인(고정연주자-바이올린,첼로,피아노,플루트) 04.11 1,469",
       "autoCollected": true
     },
     {
@@ -1988,7 +4298,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 중구 운남동 하늘도시 플루트 바이올린 선생님 구인합니다. 인천 중구 인천 서해구 인천 연수구 운남동 하늘도시 플루트 바이올린 선생님 구인합니다. 04.04 612",
+      "searchText": "인천 중구 운남동 하늘도시 플루트 바이올린 선생님 구인합니다. 인천 중구 인천 서해구 인천 연수구 운남동 하늘도시 플루트 바이올린 선생님 구인합니다. 04.04 614",
       "autoCollected": true
     },
     {
@@ -2017,7 +4327,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 계양구 송도교향악단에서 바이올린,첼로,플루트 선생님을 모집합니다. 인천 계양구 인천 남동구 인천 서해구 송도교향악단에서 바이올린,첼로,플루트 선생님을 모집합니다. 04.02 1,003",
+      "searchText": "인천 계양구 송도교향악단에서 바이올린,첼로,플루트 선생님을 모집합니다. 인천 계양구 인천 남동구 인천 서해구 송도교향악단에서 바이올린,첼로,플루트 선생님을 모집합니다. 04.02 1,004",
       "autoCollected": true
     },
     {
@@ -2046,7 +4356,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 인천 플루트선생님 모집합니다~ 인천 부평구 인천 플루트선생님 모집합니다~ 03.28 698",
+      "searchText": "인천 부평구 인천 플루트선생님 모집합니다~ 인천 부평구 인천 플루트선생님 모집합니다~ 03.28 699",
       "autoCollected": true
     },
     {
@@ -2225,7 +4535,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "케이아츠에듀 2026 서울학생필하모닉오케스트라 파트멘토(강사) 초빙 공고 서울 은평구 케이아츠에듀 마감 2026 서울학생필하모닉오케스트라 파트멘토(강사) 초빙 공고 경력 1년 대학교(4년) 서울 은평구 가좌로 208 (응암동) 일급 150,000원 ~ 150,000원 계약직 주1일 마감 2026-02-02 등록 2026-02-11 마감 2583",
+      "searchText": "케이아츠에듀 2026 서울학생필하모닉오케스트라 파트멘토(강사) 초빙 공고 서울 은평구 케이아츠에듀 마감 2026 서울학생필하모닉오케스트라 파트멘토(강사) 초빙 공고 경력 1년 대학교(4년) 서울 은평구 가좌로 208 (응암동) 일급 150,000원 ~ 150,000원 계약직 주1일 마감 2026-02-02 등록 2026-02-11 마감 2586",
       "autoCollected": true
     },
     {
@@ -2256,7 +4566,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "(재)금천문화재단 2026년 「꿈의 오케스트라 금천」 음악강사 및 코디네이터 모집 공고 서울 금천구 (재)금천문화재단 마감 2026년 「꿈의 오케스트라 금천」 음악강사 및 코디네이터 모집 공고 경력 1년 대학교(2~3년) 서울 금천구 시흥대로115길 48 (독산동) 시급 12,121원 ~ 43,000원 계약직 주2일 마감 2026-01-23 등록 2026-02-04 마감 966",
+      "searchText": "(재)금천문화재단 2026년 「꿈의 오케스트라 금천」 음악강사 및 코디네이터 모집 공고 서울 금천구 (재)금천문화재단 마감 2026년 「꿈의 오케스트라 금천」 음악강사 및 코디네이터 모집 공고 경력 1년 대학교(2~3년) 서울 금천구 시흥대로115길 48 (독산동) 시급 12,121원 ~ 43,000원 계약직 주2일 마감 2026-01-23 등록 2026-02-04 마감 967",
       "autoCollected": true
     },
     {
@@ -2466,7 +4776,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "하트하트아트앤컬쳐 하트하트 아트앤컬처 발달장애인 연주자(하트하트오케스트라 단원) 채용 공고 서울 송파구 하트하트아트앤컬쳐 마감 하트하트 아트앤컬처 발달장애인 연주자(하트하트오케스트라 단원) 채용 공고 경력무관 고등학교 서울 송파구 송이로23길 34 (가락동) 월급 0원 ~ 0원 정규직 주5일 마감 2026-01-15 등록 2026-01-30 마감 1145",
+      "searchText": "하트하트아트앤컬쳐 하트하트 아트앤컬처 발달장애인 연주자(하트하트오케스트라 단원) 채용 공고 서울 송파구 하트하트아트앤컬쳐 마감 하트하트 아트앤컬처 발달장애인 연주자(하트하트오케스트라 단원) 채용 공고 경력무관 고등학교 서울 송파구 송이로23길 34 (가락동) 월급 0원 ~ 0원 정규직 주5일 마감 2026-01-15 등록 2026-01-30 마감 1150",
       "autoCollected": true
     },
     {
@@ -2495,7 +4805,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 인천,부천 2월 28일 콩쿨(초등학생, 플루트) 반주자 선생님 구인합니다. 인천 연수구 경기 부천시 인천,부천 2월 28일 콩쿨(초등학생, 플루트) 반주자 선생님 구인합니다. 01.15 1,045",
+      "searchText": "인천 연수구 인천,부천 2월 28일 콩쿨(초등학생, 플루트) 반주자 선생님 구인합니다. 인천 연수구 경기 부천시 인천,부천 2월 28일 콩쿨(초등학생, 플루트) 반주자 선생님 구인합니다. 01.15 1,046",
       "autoCollected": true
     },
     {
@@ -2584,7 +4894,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 계양구 보컬,관악part 선생님 연락주세요.(다성소울뮤즈).서양악기 모든part지… 인천 계양구 보컬,관악part 선생님 연락주세요.(다성소울뮤즈).서양악기 모든part지… 11.01 676",
+      "searchText": "인천 계양구 보컬,관악part 선생님 연락주세요.(다성소울뮤즈).서양악기 모든part지… 인천 계양구 보컬,관악part 선생님 연락주세요.(다성소울뮤즈).서양악기 모든part지… 11.01 678",
       "autoCollected": true
     },
     {
@@ -2787,7 +5097,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 플루트 선생님 모십니다. 인천 서해구 플루트 선생님 모십니다. 05.28 749",
+      "searchText": "인천 서해구 플루트 선생님 모십니다. 인천 서해구 플루트 선생님 모십니다. 05.28 750",
       "autoCollected": true
     },
     {
@@ -2845,7 +5155,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 플루트 선생님 모십니다 (여성분만) 인천 남동구 인천 미추홀구 인천 부평구 플루트 선생님 모십니다 (여성분만) 05.12 717",
+      "searchText": "인천 남동구 플루트 선생님 모십니다 (여성분만) 인천 남동구 인천 미추홀구 인천 부평구 플루트 선생님 모십니다 (여성분만) 05.12 718",
       "autoCollected": true
     },
     {
@@ -2990,7 +5300,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 플루트 강사 채용 인천 연수구 플루트 강사 채용 03.26 535",
+      "searchText": "인천 연수구 플루트 강사 채용 인천 연수구 플루트 강사 채용 03.26 537",
       "autoCollected": true
     },
     {
@@ -3051,7 +5361,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "엔엠케이(nmk) 2025 nmk 오케스트라 아카데미 단원모집 (대학생) 서울 서초구 엔엠케이(nmk) 마감 2025 nmk 오케스트라 아카데미 단원모집 (대학생) 경력무관,신입 대학교(4년) 서울 서초구 반포대로 63 (서초동) 시급 0원 ~ 0원 인턴 주3일 마감 2025-03-06 등록 2025-04-06 마감 1013",
+      "searchText": "엔엠케이(nmk) 2025 nmk 오케스트라 아카데미 단원모집 (대학생) 서울 서초구 엔엠케이(nmk) 마감 2025 nmk 오케스트라 아카데미 단원모집 (대학생) 경력무관,신입 대학교(4년) 서울 서초구 반포대로 63 (서초동) 시급 0원 ~ 0원 인턴 주3일 마감 2025-03-06 등록 2025-04-06 마감 1014",
       "autoCollected": true
     },
     {
@@ -3110,7 +5420,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "엔엠케이(nmk) nmk 2025 오케스트라 / 성악 연주자 공모 서울 서초구 엔엠케이(nmk) 마감 nmk 2025 오케스트라 / 성악 연주자 공모 신입,경력 2년 대학교(4년) 서울 서초구 반포대로 63 (서초동) 일급 0원 ~ 0원 계약직 주3일 마감 2025-03-01 등록 2025-03-21 마감 1345",
+      "searchText": "엔엠케이(nmk) nmk 2025 오케스트라 / 성악 연주자 공모 서울 서초구 엔엠케이(nmk) 마감 nmk 2025 오케스트라 / 성악 연주자 공모 신입,경력 2년 대학교(4년) 서울 서초구 반포대로 63 (서초동) 일급 0원 ~ 0원 계약직 주3일 마감 2025-03-01 등록 2025-03-21 마감 1346",
       "autoCollected": true
     },
     {
@@ -3139,7 +5449,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 계양구 송도교향악단에서 바이올린,첼로,플루트 선생님 모십니다 인천 계양구 인천 서해구 인천 동구 송도교향악단에서 바이올린,첼로,플루트 선생님 모십니다 02.26 1,339",
+      "searchText": "인천 계양구 송도교향악단에서 바이올린,첼로,플루트 선생님 모십니다 인천 계양구 인천 서해구 인천 동구 송도교향악단에서 바이올린,첼로,플루트 선생님 모십니다 02.26 1,348",
       "autoCollected": true
     },
     {
@@ -3168,7 +5478,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 플루트강사 구합니다 인천 연수구 플루트강사 구합니다 01.10 833",
+      "searchText": "인천 연수구 플루트강사 구합니다 인천 연수구 플루트강사 구합니다 01.10 836",
       "autoCollected": true
     },
     {
@@ -3197,7 +5507,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 롯데마트 검단점 문화센터 (목)플루트 , (토)기타 강사 구인 인천 서해구 롯데마트 검단점 문화센터 (목)플루트 , (토)기타 강사 구인 01.07 928",
+      "searchText": "인천 서해구 롯데마트 검단점 문화센터 (목)플루트 , (토)기타 강사 구인 인천 서해구 롯데마트 검단점 문화센터 (목)플루트 , (토)기타 강사 구인 01.07 929",
       "autoCollected": true
     },
     {
@@ -3285,7 +5595,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 인천 송도 신도시 플루트 선생님 구합니다. 인천 연수구 인천 송도 신도시 플루트 선생님 구합니다. 12.16 811",
+      "searchText": "인천 연수구 인천 송도 신도시 플루트 선생님 구합니다. 인천 연수구 인천 송도 신도시 플루트 선생님 구합니다. 12.16 816",
       "autoCollected": true
     },
     {
@@ -3372,7 +5682,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 8월15일 광복절 플루트대타선생님 구합니다 인천 부평구 인천 계양구 경기 부천시 8월15일 광복절 플루트대타선생님 구합니다 08.11 932",
+      "searchText": "인천 부평구 8월15일 광복절 플루트대타선생님 구합니다 인천 부평구 인천 계양구 경기 부천시 8월15일 광복절 플루트대타선생님 구합니다 08.11 933",
       "autoCollected": true
     },
     {
@@ -3431,7 +5741,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 플루트 선생님 구인합니다 인천 남동구 플루트 선생님 구인합니다 05.20 664",
+      "searchText": "인천 남동구 플루트 선생님 구인합니다 인천 남동구 플루트 선생님 구인합니다 05.20 666",
       "autoCollected": true
     },
     {
@@ -3460,7 +5770,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 부평구 플루트 선생님 구합니다. 인천 부평구 플루트 선생님 구합니다. 04.22 1,002",
+      "searchText": "인천 부평구 플루트 선생님 구합니다. 인천 부평구 플루트 선생님 구합니다. 04.22 1,004",
       "autoCollected": true
     },
     {
@@ -3489,7 +5799,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 부평구 플루트 선생님 구합니다. 인천 부평구 플루트 선생님 구합니다. 04.08 949",
+      "searchText": "인천 부평구 플루트 선생님 구합니다. 인천 부평구 플루트 선생님 구합니다. 04.08 950",
       "autoCollected": true
     },
     {
@@ -3518,7 +5828,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 부평구 플루트 강사 구합니다. 인천 부평구 플루트 강사 구합니다. 02.26 881",
+      "searchText": "인천 부평구 플루트 강사 구합니다. 인천 부평구 플루트 강사 구합니다. 02.26 883",
       "autoCollected": true
     },
     {
@@ -3547,7 +5857,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 송도 개인레슨 플루트선생님 구인 인천 연수구 송도 개인레슨 플루트선생님 구인 02.25 674",
+      "searchText": "인천 연수구 송도 개인레슨 플루트선생님 구인 인천 연수구 송도 개인레슨 플루트선생님 구인 02.25 676",
       "autoCollected": true
     },
     {
@@ -3576,7 +5886,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 이번주 금요일 플루트대타 선생님 구합니다 (6시40분~7시30분) 인천 부평구 경기 부천시 인천 계양구 이번주 금요일 플루트대타 선생님 구합니다 (6시40분~7시30분) 01.23 954",
+      "searchText": "인천 부평구 이번주 금요일 플루트대타 선생님 구합니다 (6시40분~7시30분) 인천 부평구 경기 부천시 인천 계양구 이번주 금요일 플루트대타 선생님 구합니다 (6시40분~7시30분) 01.23 956",
       "autoCollected": true
     },
     {
@@ -3667,7 +5977,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "사회복지법인 함께걷는아이들 2024년 올키즈스트라 상위관악단 음악레슨강사 채용 공고 서울 서초구 사회복지법인 함께걷는아이들 마감 2024년 올키즈스트라 상위관악단 음악레슨강사 채용 공고 경력무관 대학교(4년) 서울 서초구 서초대로74길 23 (서초동, 서초타운트라팰리스) 월급 500,000원 ~ 0원 계약직 주1일 마감 2023-12-20 등록 2024-01-05 마감 981",
+      "searchText": "사회복지법인 함께걷는아이들 2024년 올키즈스트라 상위관악단 음악레슨강사 채용 공고 서울 서초구 사회복지법인 함께걷는아이들 마감 2024년 올키즈스트라 상위관악단 음악레슨강사 채용 공고 경력무관 대학교(4년) 서울 서초구 서초대로74길 23 (서초동, 서초타운트라팰리스) 월급 500,000원 ~ 0원 계약직 주1일 마감 2023-12-20 등록 2024-01-05 마감 982",
       "autoCollected": true
     },
     {
@@ -3696,7 +6006,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "(재)국립심포니오케스트라 2024 국립심포니 [knso국제아카데미] 국내 참가자 모집 공고 서울 서초구 (재)국립심포니오케스트라 마감 2024 국립심포니 [knso국제아카데미] 국내 참가자 모집 공고 경력무관 대학교(4년) 서울 서초구 남부순환로 2406 (서초동) 월급 1,700,000원 ~ 0원 관계없음 주5일 마감 2023-12-01 등록 2024-01-31 마감 1515",
+      "searchText": "(재)국립심포니오케스트라 2024 국립심포니 [knso국제아카데미] 국내 참가자 모집 공고 서울 서초구 (재)국립심포니오케스트라 마감 2024 국립심포니 [knso국제아카데미] 국내 참가자 모집 공고 경력무관 대학교(4년) 서울 서초구 남부순환로 2406 (서초동) 월급 1,700,000원 ~ 0원 관계없음 주5일 마감 2023-12-01 등록 2024-01-31 마감 1517",
       "autoCollected": true
     },
     {
@@ -3725,7 +6035,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 11월16일 목요일 플루트대타구합니다 3시~5시 인천 부평구 경기 부천시 인천 계양구 11월16일 목요일 플루트대타구합니다 3시~5시 11.09 1,001",
+      "searchText": "인천 부평구 11월16일 목요일 플루트대타구합니다 3시~5시 인천 부평구 경기 부천시 인천 계양구 11월16일 목요일 플루트대타구합니다 3시~5시 11.09 1,002",
       "autoCollected": true
     },
     {
@@ -3754,7 +6064,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 11월3일 금요일 플루트 대타선생님 6시40분~7시30분 경기 부천시 인천 부평구 인천 계양구 11월3일 금요일 플루트 대타선생님 6시40분~7시30분 11.01 963",
+      "searchText": "인천 부평구 11월3일 금요일 플루트 대타선생님 6시40분~7시30분 경기 부천시 인천 부평구 인천 계양구 11월3일 금요일 플루트 대타선생님 6시40분~7시30분 11.01 966",
       "autoCollected": true
     },
     {
@@ -3783,7 +6093,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 계양구 인천 서구 바이올린,첼로,플루트,드럼선생님을 모십니다. 인천 계양구 인천 서해구 인천 부평구 인천 서구 바이올린,첼로,플루트,드럼선생님을 모십니다. 09.19 2,101",
+      "searchText": "인천 계양구 인천 서구 바이올린,첼로,플루트,드럼선생님을 모십니다. 인천 계양구 인천 서해구 인천 부평구 인천 서구 바이올린,첼로,플루트,드럼선생님을 모십니다. 09.19 2,102",
       "autoCollected": true
     },
     {
@@ -3842,7 +6152,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 계양구 6/25 교회 오케스트라 플루트 대타 구해요 인천 계양구 6/25 교회 오케스트라 플루트 대타 구해요 06.20 1,079",
+      "searchText": "인천 계양구 6/25 교회 오케스트라 플루트 대타 구해요 인천 계양구 6/25 교회 오케스트라 플루트 대타 구해요 06.20 1,081",
       "autoCollected": true
     },
     {
@@ -3871,7 +6181,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.23 1,255",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.23 1,256",
       "autoCollected": true
     },
     {
@@ -3900,7 +6210,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.22 1,130",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.22 1,131",
       "autoCollected": true
     },
     {
@@ -3929,7 +6239,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.21 1,256",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.21 1,258",
       "autoCollected": true
     },
     {
@@ -3958,7 +6268,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.19 1,274",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.19 1,275",
       "autoCollected": true
     },
     {
@@ -3987,7 +6297,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.19 1,147",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.19 1,149",
       "autoCollected": true
     },
     {
@@ -4016,7 +6326,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.18 1,146",
+      "searchText": "인천 남동구 피아노 전임 선생님 구합니다 인천 남동구 피아노 전임 선생님 구합니다 05.18 1,147",
       "autoCollected": true
     },
     {
@@ -4045,7 +6355,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 송도지역 기타 플루트 클라리넷강사 구합니다 인천 연수구 송도지역 기타 플루트 클라리넷강사 구합니다 04.24 1,179",
+      "searchText": "인천 연수구 송도지역 기타 플루트 클라리넷강사 구합니다 인천 연수구 송도지역 기타 플루트 클라리넷강사 구합니다 04.24 1,182",
       "autoCollected": true
     },
     {
@@ -4074,7 +6384,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 연수구 클라리넷 플루트 바이올린 기타 강사모집합니다 인천송도 인천 연수구 클라리넷 플루트 바이올린 기타 강사모집합니다 인천송도 04.19 1,233",
+      "searchText": "인천 연수구 클라리넷 플루트 바이올린 기타 강사모집합니다 인천송도 인천 연수구 클라리넷 플루트 바이올린 기타 강사모집합니다 인천송도 04.19 1,235",
       "autoCollected": true
     },
     {
@@ -4132,7 +6442,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 미추홀구 3/18(토) 2시30분예식 플루트 연주자구합니다. 인천주안인근웨딩홀 인천 미추홀구 인천 부평구 인천 서해구 3/18(토) 2시30분예식 플루트 연주자구합니다. 인천주안인근웨딩홀 02.17 1,197",
+      "searchText": "인천 미추홀구 3/18(토) 2시30분예식 플루트 연주자구합니다. 인천주안인근웨딩홀 인천 미추홀구 인천 부평구 인천 서해구 3/18(토) 2시30분예식 플루트 연주자구합니다. 인천주안인근웨딩홀 02.17 1,198",
       "autoCollected": true
     },
     {
@@ -4161,7 +6471,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 부평구 2월3일 금요일 오전 플루트대타 선생님 구합니다 경기 부천시 인천 부평구 2월3일 금요일 오전 플루트대타 선생님 구합니다 01.27 1,176",
+      "searchText": "인천 부평구 2월3일 금요일 오전 플루트대타 선생님 구합니다 경기 부천시 인천 부평구 2월3일 금요일 오전 플루트대타 선생님 구합니다 01.27 1,178",
       "autoCollected": true
     },
     {
@@ -4191,7 +6501,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "(재)국립심포니오케스트라 2023 국립심포니 인터내셔널 오케스트라 아카데미 국내 참가자 모집 공고 서울 서초구 (재)국립심포니오케스트라 마감 2023 국립심포니 인터내셔널 오케스트라 아카데미 국내 참가자 모집 공고 경력무관 대학교(2~3년) 서울 서초구 남부순환로 2406 (서초동) 월급 0원 ~ 0원 관계없음 주1일 마감 2023-01-16 등록 2023-01-23 마감 591",
+      "searchText": "(재)국립심포니오케스트라 2023 국립심포니 인터내셔널 오케스트라 아카데미 국내 참가자 모집 공고 서울 서초구 (재)국립심포니오케스트라 마감 2023 국립심포니 인터내셔널 오케스트라 아카데미 국내 참가자 모집 공고 경력무관 대학교(2~3년) 서울 서초구 남부순환로 2406 (서초동) 월급 0원 ~ 0원 관계없음 주1일 마감 2023-01-16 등록 2023-01-23 마감 592",
       "autoCollected": true
     },
     {
@@ -4221,7 +6531,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 부평구 부천 플루트 앙상블에서 전공쌤 구합니다. 서울 구로구 인천 부평구 경기 부천시 부천 플루트 앙상블에서 전공쌤 구합니다. 12.29 1,276",
+      "searchText": "인천 부평구 부천 플루트 앙상블에서 전공쌤 구합니다. 서울 구로구 인천 부평구 경기 부천시 부천 플루트 앙상블에서 전공쌤 구합니다. 12.29 1,277",
       "autoCollected": true
     },
     {
@@ -4250,7 +6560,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 동구 인천 바이올린, 플루트 전공 선생님을 모십니다 인천 동구 인천 바이올린, 플루트 전공 선생님을 모십니다 12.19 1,210",
+      "searchText": "인천 동구 인천 바이올린, 플루트 전공 선생님을 모십니다 인천 동구 인천 바이올린, 플루트 전공 선생님을 모십니다 12.19 1,211",
       "autoCollected": true
     },
     {
@@ -4280,7 +6590,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,첼로1 인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,첼로1 12.06 1,120",
+      "searchText": "인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,첼로1 인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,첼로1 12.06 1,123",
       "autoCollected": true
     },
     {
@@ -4310,7 +6620,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,바이올린1,… 인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,바이올린1,… 11.30 1,208",
+      "searchText": "인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,바이올린1,… 인천 동구 인천 성탄절칸타타 악기 연주자 모십니다. 플루트1,오보에1,바이올린1,… 11.30 1,209",
       "autoCollected": true
     },
     {
@@ -4339,7 +6649,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 서해구 12/1(목). 검단 인천 완정초등학교 연주 플릇1명 모십니다 인천 서해구 12/1(목). 검단 인천 완정초등학교 연주 플릇1명 모십니다 11.25 1,064",
+      "searchText": "인천 서해구 12/1(목). 검단 인천 완정초등학교 연주 플릇1명 모십니다 인천 서해구 12/1(목). 검단 인천 완정초등학교 연주 플릇1명 모십니다 11.25 1,066",
       "autoCollected": true
     },
     {
@@ -4368,7 +6678,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 남동구 피아노 파트 선생님 구합니다. 인천 남동구 피아노 파트 선생님 구합니다. 11.18 1,278",
+      "searchText": "인천 남동구 피아노 파트 선생님 구합니다. 인천 남동구 피아노 파트 선생님 구합니다. 11.18 1,279",
       "autoCollected": true
     },
     {
@@ -4398,7 +6708,7 @@
         "플루트",
         "플룻"
       ],
-      "searchText": "인천 부평구 경기도 부천및 인천지역 피아노 방문 개인레슨 해주실 선생님 구합… 경기 부천시 인천 부평구 인천 계양구 경기도 부천및 인천지역 피아노 방문 개인레슨 해주실 선생님 구합… 10.13 1,865",
+      "searchText": "인천 부평구 경기도 부천및 인천지역 피아노 방문 개인레슨 해주실 선생님 구합… 경기 부천시 인천 부평구 인천 계양구 경기도 부천및 인천지역 피아노 방문 개인레슨 해주실 선생님 구합… 10.13 1,867",
       "autoCollected": true
     },
     {
@@ -4427,7 +6737,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 김포 플루트 선생님 구합니다 경기 김포시 경기 일산 인천 서해구 김포 플루트 선생님 구합니다 06.27 1,168",
+      "searchText": "인천 서해구 김포 플루트 선생님 구합니다 경기 김포시 경기 일산 인천 서해구 김포 플루트 선생님 구합니다 06.27 1,170",
       "autoCollected": true
     },
     {
@@ -4485,7 +6795,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 전체 바이올린,플루트 선생님 구합니다 경기 부천시 인천 전체 서울 전체 바이올린,플루트 선생님 구합니다 06.07 1,461",
+      "searchText": "인천 전체 바이올린,플루트 선생님 구합니다 경기 부천시 인천 전체 서울 전체 바이올린,플루트 선생님 구합니다 06.07 1,462",
       "autoCollected": true
     },
     {
@@ -4514,7 +6824,7 @@
       "matchedKeywords": [
         "플루트"
       ],
-      "searchText": "인천 연수구 인천 연수구 플루트 선생님 모십니다. 인천 연수구 인천 연수구 플루트 선생님 모십니다. 05.30 1,330",
+      "searchText": "인천 연수구 인천 연수구 플루트 선생님 모십니다. 인천 연수구 인천 연수구 플루트 선생님 모십니다. 05.30 1,331",
       "autoCollected": true
     },
     {
@@ -4543,7 +6853,7 @@
       "matchedKeywords": [
         "플룻"
       ],
-      "searchText": "인천 서해구 플루트선생님 모십니다. 인천 서해구 플루트선생님 모십니다. 05.10 1,024",
+      "searchText": "인천 서해구 플루트선생님 모십니다. 인천 서해구 플루트선생님 모십니다. 05.10 1,025",
       "autoCollected": true
     },
     {
@@ -6409,35 +8719,6 @@
         "플룻"
       ],
       "searchText": "인천 서해구 * 삭제된 게시물 입니다. 인천 서해구 * 삭제된 게시물 입니다. 02.08 264",
-      "autoCollected": true
-    },
-    {
-      "id": "lessoninfo_180330",
-      "source": "레슨인포",
-      "sourceId": "lessoninfo",
-      "sourceItemId": "180330",
-      "postedAt": "2002-01-01",
-      "recruitStatus": "모집종료",
-      "isActive": false,
-      "organization": "",
-      "jobType": "음악학원·레슨강사",
-      "title": "* 삭제된 게시물 입니다.",
-      "deadline": "",
-      "startDate": "",
-      "endDate": "",
-      "region": "인천 남동구",
-      "address": "",
-      "url": "https://www.lessoninfo.co.kr/music-jobs/180330",
-      "tags": [
-        "플루트"
-      ],
-      "instrumentTags": [
-        "플루트"
-      ],
-      "matchedKeywords": [
-        "플룻"
-      ],
-      "searchText": "인천 남동구 * 삭제된 게시물 입니다. 인천 남동구 * 삭제된 게시물 입니다. 09.19 801",
       "autoCollected": true
     }
   ]
